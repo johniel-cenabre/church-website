@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-sans text-church-primary bg-church-bg antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 sm:py-24 md:py-28 lg:py-32;
+  }
+  .container-narrow {
+    @apply max-w-3xl mx-auto px-5 sm:px-8;
+  }
+  .container-wide {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-16;
+  }
+  .section-head {
+    @apply max-w-2xl;
+  }
+  /* Curved section divisions — applied only to section containers, not forms/buttons/images */
+  .section-curve-bottom {
+    clip-path: url(#section-curve-bottom);
+  }
+  .section-curve-top {
+    clip-path: url(#section-curve-top);
+  }
+  .section-curve-both {
+    clip-path: url(#section-curve-both);
+  }
+}
