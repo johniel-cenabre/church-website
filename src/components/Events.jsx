@@ -1,9 +1,9 @@
 import { CalendarDays } from 'lucide-react';
 
 const events = [
-  { title: 'Church construction', date: 'Sundays', time: '1:30 PM', tag: 'Fellowship' },
-  { title: 'Church dedication', date: 'April 19', time: '1:00 PM', tag: 'Worship' },
-  { title: 'Youth retreat', date: 'April 24–26', time: 'All weekend', tag: 'Youth' },
+  { title: 'Youth Discipleship', date: 'Sundays', time: '1:30 PM', tag: 'Fellowship' },
+  { title: 'Church Anniversary', date: 'November 28', time: '3:00 PM', tag: 'Celebration' },
+  { title: 'Youth Camp', date: 'December 20–23', time: '3:00 PM - 10:00 AM', tag: 'Youth' },
 ];
 
 export default function Events() {

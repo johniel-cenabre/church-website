@@ -24,7 +24,7 @@ export default function Hero({ isShownMinistries }) {
         <div className="mt-12 flex flex-col sm:flex-row gap-3 justify-center animate-slide-up opacity-0 [animation-delay:0.6s] [animation-fill-mode:forwards]">
           <a
             href="#services"
-            className="inline-flex items-center justify-center px-7 py-3.5 bg-gradient-radial from-church-accentLight to-church-accent text-church-light text-sm font-semibold rounded-full hover:from-church-accent hover:to-church-primary transition-all hover:scale-[1.02]"
+            className="inline-flex items-center justify-center px-7 py-3.5 border-2 border-church-light/70 text-church-light text-sm font-semibold rounded-full hover:bg-church-light/10 hover:border-church-light transition-all"
           >
             Service times
           </a>
@@ -36,7 +36,7 @@ export default function Hero({ isShownMinistries }) {
           </a>
           {isShownMinistries && <a
             href="#ministries"
-            className="inline-flex items-center justify-center px-7 py-3.5 border-2 border-church-light/70 text-church-light text-sm font-semibold rounded-full hover:bg-church-light/10 hover:border-church-light transition-all"
+            className="inline-flex items-center justify-center px-7 py-3.5 bg-gradient-radial from-church-accentLight to-church-accent text-church-light text-sm font-semibold rounded-full hover:from-church-accent hover:to-church-primary transition-all hover:scale-[1.02]"
           >
             Our passion
           </a>}
